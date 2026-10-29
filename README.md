@@ -17,11 +17,11 @@ Highly analytical AI student with a foundational background in Machine Learning 
 
 ### 🛠️ Technical Skills
 
+*   **Programming Languages:** Python, C++, SQL.
 *   **Machine Learning & Deep Learning:** Scikit-learn, PyTorch, NumPy, Pandas.
 *   **NLP & LLM:** Transformer, Hugging Face, RAG, LangChain, VectorDB.
 *   **Web Development & API:** FastAPI, Node.js, HTML, CSS, JavaScript.
-*   **Programming Languages:** Python, C++, SQL.
-*   **Tools:** GitHub, VSCode, SQL Server, Docker, Supabase, Render, Vercel, LaTeX.
+*   **Tools:** GitHub, Docker, SQL Server, Supabase, Render, Vercel, VSCode, LaTeX.
 *   **Foreign Language:** English (B1).
 
 ---
