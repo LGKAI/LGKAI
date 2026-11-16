@@ -28,6 +28,6 @@ Highly analytical AI student with a foundational background in Machine Learning 
 
 ### 🌟 Featured Projects
 
+* 📻 **[AuraTranslateEdge-OneVoice](https://github.com/LGKAI/AuraTranslateEdge-OneVoice)**
 * 🗺️ **[AI-AR-Campus-Explorer](https://github.com/LGKAI/AI-AR-Campus-Explorer)**
 * 🏯 **[Portal-HoLeVan-Phai4-Chi2](https://github.com/LGKAI/Portal-HoLeVan-Phai4-Chi2)**
-* 📻 **[AuraTranslateEdge-OneVoice](https://github.com/LGKAI/AuraTranslateEdge-OneVoice)**
