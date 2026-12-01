@@ -1,4 +1,4 @@
-# Hi there, I'm Le Gia Khanh - LGKAI ! 👋
+# This is Le Gia Khanh - LGKAI ! 👋
 
 ### 🚀 AI Engineer
 
